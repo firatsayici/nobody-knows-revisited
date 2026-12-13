@@ -1,0 +1,13 @@
+# Versions used for the published results (Python 3.13)
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+lightgbm==4.7.0
+statsmodels==0.15.0
+shap==0.54.1
+matplotlib==3.11.2
+tabulate==0.10.0
+openpyxl
+# optional, faster reading of .xlsx input
+polars==2.2.0
+fastexcel
