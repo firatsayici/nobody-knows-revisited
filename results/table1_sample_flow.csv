@@ -1,0 +1,8 @@
+step,n
+Random sample of TMDB titles,200000
+IMDb rating present,78914
+"Status ""Released""",78875
+Runtime >= 40 min,54758
+Release year 1920-2023,50826
+IMDb votes >= 25,40636
+Unique IMDb identifier,40636
