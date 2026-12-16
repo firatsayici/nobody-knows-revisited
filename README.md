@@ -2,7 +2,7 @@
 
 Replication materials for:
 
-> Sayıcı, F. (under review). *Nobody knows, revisited: Pre-release predictability and cultural origin in online film ratings.*
+> Sayıcı, F. (under review). *Nobody knows, revisited: Predictability, selection and cultural origin in online film ratings.*
 
 Author: Fırat Sayıcı, Department of Radio, Television and Cinema, Istanbul Esenyurt University, Istanbul, Türkiye ([ORCID 0000-0001-8041-6847](https://orcid.org/0000-0001-8041-6847)).
 
@@ -13,6 +13,9 @@ Author: Fırat Sayıcı, Department of Radio, Television and Cinema, Istanbul Es
 | `sample_200k.py` | Draws the random sample of 200,000 titles from the source file (seed 42) |
 | `analysis.py` | Builds the analytic sample and produces every table, figure and number in the article |
 | `results/` | Output of `analysis.py` on the data used in the article: `summary.md`, all tables as CSV, three figures (300 dpi), tuned hyperparameters |
+| `revision.py` | Additional analyses: revenue versus rating predictability, selection into the rating sample by language, genre-only models and IMDb–TMDB genre comparison |
+| `revision_roi.py` | Rating, log revenue and log return on budget for films with known budget and revenue |
+| `results_revision/` | Output of `revision.py` and `revision_roi.py` |
 | `data/analytic_sample_imdb_ids.csv` | IMDb identifiers of the 40,636 films in the analytic sample |
 | `requirements.txt` | Package versions used for the published results |
 
@@ -40,6 +43,10 @@ python sample_200k.py --source TMDB_all_movies.csv --out imdb_200k_rastgele.csv
 
 # 2. Run the full analysis (about 12 minutes on two CPU cores)
 python analysis.py --data imdb_200k_rastgele.csv --out results
+
+# 3. Run the additional analyses (about 4 minutes)
+python revision.py --data imdb_200k_rastgele.csv --out results_revision
+python revision_roi.py --data imdb_200k_rastgele.csv --out results_revision
 ```
 
 `analysis.py --fast` runs a quick smoke test with small settings. All random processes use seed 42; two runs on the
