@@ -1,0 +1,7 @@
+{
+  "n_films": 8153,
+  "min_tmdb_votes": 25,
+  "corr_genre_coefs": 0.9691909376789569,
+  "slope_tmdb_on_imdb": 0.7172363546262261,
+  "corr_ratings": 0.8312189055009529
+}
